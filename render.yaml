@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: thiruvizha-payments
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    disk:
+      name: thiruvizha-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: RECEIVER_UPI_ID
+        value: srajaji02@oksbi
+      - key: DB_PATH
+        value: /var/data/payments.db
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true

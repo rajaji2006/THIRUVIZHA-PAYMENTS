@@ -12,8 +12,8 @@ app.use(express.json({ limit: "20kb" }));
 app.use(express.urlencoded({ extended: false, limit: "20kb" }));
 
 const PORT = process.env.PORT || 3000;
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 958566Vr@;
-const SESSION_SECRET = process.env.SESSION_SECRET || Velraju;
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD;
+const SESSION_SECRET = process.env.SESSION_SECRET;
 const RECEIVER_UPI_ID = process.env.RECEIVER_UPI_ID || "srajaji02@oksbi";
 const DB_PATH = process.env.DB_PATH || path.join(__dirname, "data", "payments.db");
 
